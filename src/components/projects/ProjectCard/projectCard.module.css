@@ -1,0 +1,61 @@
+.card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1rem;
+  padding: clamp(0.9rem, 2vw, 1.25rem);
+  border-radius: 1.1rem;
+  background: var(--color-secondary);
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.card :global(h3) {
+  margin-top: 0.25rem;
+  color: var(--color-text);
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.card :global(p) {
+  margin-top: 0.45rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.card :global(a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+  padding-top: 1.25rem;
+  color: var(--color-accent);
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.card :global(a span) {
+  transition: transform 180ms ease;
+}
+
+.card :global(a:hover span),
+.card :global(a:focus-visible span) {
+  transform: translate(0.15rem, -0.15rem);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card:hover {
+    box-shadow: 0 1rem 2rem rgb(23 32 51 / 8%);
+    transform: translateY(-0.2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card :global(a span) {
+    transition: none;
+  }
+}

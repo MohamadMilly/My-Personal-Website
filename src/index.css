@@ -1,0 +1,23 @@
+:root {
+  color-scheme: light;
+  --color-accent: oklch(54.6% 0.245 262.881);
+  --color-background: #fff;
+  --color-secondary: #f1f5f9;
+  --color-text: #172033;
+  --color-muted: #64748b;
+  --font-primary: "Google Sans Flex", sans-serif;
+
+  font-family: var(--font-primary);
+  color: var(--color-text);
+  background: var(--color-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 330px;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  background: var(--color-background);
+}
+

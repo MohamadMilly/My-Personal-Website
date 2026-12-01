@@ -1,0 +1,39 @@
+.section {
+  width: 100%;
+  padding: clamp(3.5rem, 8vw, 7rem) clamp(1.25rem, 4vw, 3.5rem);
+  background: var(--color-background);
+}
+
+.container {
+  width: min(100%, 76rem);
+  margin-inline: auto;
+}
+
+.eyebrow {
+  margin-bottom: 0.75rem;
+  color: var(--color-accent);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+  color: var(--color-text);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 600;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+}
+
+.highlight {
+  display: inline-block;
+  color: var(--color-accent);
+  font-family: "Knewave", system-ui;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  transform: rotate(-2deg);
+}
+
