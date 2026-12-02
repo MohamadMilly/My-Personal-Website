@@ -19,5 +19,16 @@ body {
   min-height: 100vh;
   font-family: var(--font-primary);
   background: var(--color-background);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
+.highlight {
+  display: inline-block;
+  color: var(--color-accent);
+  font-family: "Knewave", system-ui;
+  font-size: 0.9em;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  transform: rotate(-2deg);
+}
