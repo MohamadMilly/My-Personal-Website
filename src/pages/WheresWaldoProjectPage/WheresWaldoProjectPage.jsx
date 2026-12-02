@@ -3,6 +3,7 @@ import { ProjectDescription } from "../../components/projects/ProjectDescription
 import { ProjectDetailsLayout } from "../../components/projects/ProjectDetailsLayout/ProjectDetailsLayout";
 import { ProjectFeatures } from "../../components/projects/ProjectFeatures/ProjectFeatures";
 import { ProjectPreviewImage } from "../../components/projects/ProjectPreviewImage/ProjectPreviewImage";
+import { ExternalLink } from "../../components/ui/ExternalLink/ExternalLink";
 import { Paragraph } from "../../components/ui/Paragraph/Paragraph";
 import preview from "../../assets/projects/wheres-waldo/gameplay.png";
 
@@ -17,6 +18,12 @@ export function WheresWaldoProjectPage() {
           I built Where’s Waldo as a timed game where players search a scene
           for specific characters and compete for the best score.
         </ProjectDescription>
+        <ExternalLink href="https://where-s-waldo-frontend-3.vercel.app/">
+          Live preview
+        </ExternalLink>
+        <ExternalLink href="https://github.com/MohamadMilly/Where-s-Waldo">
+          GitHub repository
+        </ExternalLink>
         <ProjectFeatures>
           <ul>
             <li>

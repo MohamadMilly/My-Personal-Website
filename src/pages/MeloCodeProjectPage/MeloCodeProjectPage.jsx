@@ -3,6 +3,7 @@ import { ProjectDescription } from "../../components/projects/ProjectDescription
 import { ProjectDetailsLayout } from "../../components/projects/ProjectDetailsLayout/ProjectDetailsLayout";
 import { ProjectFeatures } from "../../components/projects/ProjectFeatures/ProjectFeatures";
 import { ProjectPreviewImage } from "../../components/projects/ProjectPreviewImage/ProjectPreviewImage";
+import { ExternalLink } from "../../components/ui/ExternalLink/ExternalLink";
 import { Paragraph } from "../../components/ui/Paragraph/Paragraph";
 import preview from "../../assets/projects/melocode/path_screen.png";
 
@@ -17,6 +18,12 @@ export function MeloCodeProjectPage() {
           I built Melocode to help people learn how to code by understanding
           the concepts deeply.
         </ProjectDescription>
+        <ExternalLink href="https://melocode.vercel.app/">
+          Live preview
+        </ExternalLink>
+        <ExternalLink href="https://github.com/MohamadMilly/Melocode">
+          GitHub repository
+        </ExternalLink>
         <ProjectFeatures>
           <ul>
             <li>
