@@ -1,0 +1,124 @@
+.section {
+  width: 100%;
+  padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 4vw, 3.5rem);
+  color: var(--color-background);
+  background:
+    radial-gradient(
+      ellipse at 85% 10%,
+      rgb(84 99 245 / 16%),
+      transparent 34rem
+    ),
+    var(--color-text);
+}
+
+.container {
+  display: grid;
+  width: min(100%, 76rem);
+  grid-template-columns: minmax(0, 1.1fr) minmax(18rem, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 6rem);
+  margin-inline: auto;
+}
+
+.eyebrow {
+  margin-bottom: 0.75rem;
+  color: var(--color-secondary);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-bottom: 1rem;
+  color: var(--color-background);
+  font-size: clamp(3rem, 7vw, 5.75rem);
+  font-weight: 650;
+  letter-spacing: -0.075em;
+  line-height: 1;
+}
+
+.description {
+  max-width: 35rem;
+  color: var(--color-secondary);
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.thanks {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  color: var(--color-secondary);
+  font-size: 0.95rem;
+  opacity: 0.75;
+}
+
+.links {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.contactLink {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  gap: 0.35rem;
+  padding: clamp(1.15rem, 2.5vw, 1.6rem);
+  padding-right: 3.5rem;
+  border: 1px solid rgb(255 255 255 / 70%);
+  border-radius: 1rem;
+  background: var(--color-background);
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform 180ms ease;
+}
+
+.contactLink:hover,
+.contactLink:focus-visible {
+  transform: translateY(-3px);
+}
+
+.contactLink:focus-visible {
+  outline: 3px solid var(--color-background);
+  outline-offset: 4px;
+}
+
+.linkLabel {
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.linkValue {
+  overflow-wrap: anywhere;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  font-weight: 600;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  right: 1.25rem;
+  color: var(--color-accent);
+  font-size: 1.4rem;
+  transform: translateY(-50%);
+  transition: transform 180ms ease;
+}
+
+.contactLink:hover .arrow,
+.contactLink:focus-visible .arrow {
+  transform: translate(2px, calc(-50% - 2px));
+}
+
+@media (max-width: 760px) {
+  .container {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contactLink,
+  .arrow {
+    transition: none;
+  }
+}
