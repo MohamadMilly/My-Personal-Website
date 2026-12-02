@@ -4,6 +4,7 @@ import melocodePreview from "../../../assets/projects/melocode/path_screen.png";
 import wheresWaldoPreview from "../../../assets/projects/wheres-waldo/gameplay.png";
 import { ProjectCard } from "../ProjectCard/ProjectCard";
 import { ProjectPreviewImage } from "../ProjectPreviewImage/ProjectPreviewImage";
+import { Paragraph } from "../../ui/Paragraph/Paragraph";
 import styles from "./projectsList.module.css";
 
 export function ProjectsList() {
@@ -18,10 +19,10 @@ export function ProjectsList() {
           />
         </ProjectPreviewImage>
         <h3>Melocode</h3>
-        <p>
+        <Paragraph>
           An educational platform to teach people how to code with deep
           understanding.
-        </p>
+        </Paragraph>
         <Link to="/projects/melocode">
           Explore project <span aria-hidden="true">↗</span>
         </Link>
@@ -35,7 +36,7 @@ export function ProjectsList() {
           />
         </ProjectPreviewImage>
         <h3>Where’s Waldo</h3>
-        <p>An interactive Where’s Waldo game.</p>
+        <Paragraph>An interactive Where’s Waldo game.</Paragraph>
         <Link to="/projects/wheres-waldo">
           Explore project <span aria-hidden="true">↗</span>
         </Link>
@@ -49,7 +50,7 @@ export function ProjectsList() {
           />
         </ProjectPreviewImage>
         <h3>BlackBook</h3>
-        <p>A project featuring a dedicated profile page.</p>
+        <Paragraph>A project featuring a dedicated profile page.</Paragraph>
         <Link to="/projects/blackbook">
           Explore project <span aria-hidden="true">↗</span>
         </Link>

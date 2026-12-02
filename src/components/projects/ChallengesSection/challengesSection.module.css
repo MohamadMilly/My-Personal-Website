@@ -10,16 +10,6 @@
   letter-spacing: -0.045em;
 }
 
-.highlight {
-  display: inline-block;
-  color: var(--color-accent);
-  font-family: "Knewave", system-ui;
-  font-size: 0.9em;
-  font-weight: 400;
-  letter-spacing: -0.04em;
-  transform: rotate(-2deg);
-}
-
 .list {
   display: grid;
   gap: 1.5rem;
@@ -40,7 +30,3 @@
   font-weight: 650;
 }
 
-.list :global(p) {
-  color: var(--color-muted);
-  line-height: 1.65;
-}

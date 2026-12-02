@@ -18,16 +18,6 @@
   line-height: 1.1;
 }
 
-.tech {
-  display: inline-block;
-  color: var(--color-accent);
-  font-family: "Knewave", system-ui;
-  font-size: 0.9em;
-  font-weight: 400;
-  letter-spacing: -0.04em;
-  transform: rotate(-3deg);
-}
-
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));

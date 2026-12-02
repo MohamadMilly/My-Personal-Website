@@ -1,4 +1,5 @@
 import styles from "./projectDescription.module.css";
+import { Paragraph } from "../../ui/Paragraph/Paragraph";
 
 export function ProjectDescription({ children }) {
   return (
@@ -6,7 +7,9 @@ export function ProjectDescription({ children }) {
       <h2 className={styles.heading} id="project-overview">
         Overview
       </h2>
-      <div className={styles.description}>{children}</div>
+      <div className={styles.description}>
+        <Paragraph>{children}</Paragraph>
+      </div>
     </section>
   );
 }

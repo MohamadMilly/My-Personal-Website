@@ -11,7 +11,7 @@ export function ProjectsSection() {
       <div className={styles.container}>
         <p className={styles.eyebrow}>Selected work</p>
         <h2 className={styles.title} id="projects-title">
-          A few of my <span className={styles.highlight}>projects</span>
+          A few of my <span className="highlight">projects</span>
         </h2>
         <ProjectsList />
       </div>

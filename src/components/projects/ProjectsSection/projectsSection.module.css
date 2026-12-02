@@ -27,13 +27,3 @@
   line-height: 1.1;
 }
 
-.highlight {
-  display: inline-block;
-  color: var(--color-accent);
-  font-family: "Knewave", system-ui;
-  font-size: 0.9em;
-  font-weight: 400;
-  letter-spacing: -0.04em;
-  transform: rotate(-2deg);
-}
-

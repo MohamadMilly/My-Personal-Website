@@ -27,23 +27,20 @@
 
 .description {
   margin-top: 0.6rem;
-  color: var(--color-muted);
   font-size: clamp(2rem, 2.5vw, 2.5rem);
+}
+
+.description :global(p) {
   line-height: 1.5;
 }
 
 .architecture {
   position: relative;
-  display: inline-block;
   isolation: isolate;
-  color: var(--color-accent);
-  font-family: "Knewave", system-ui;
   font-size: 1.05em;
-  font-weight: 400;
   letter-spacing: -0.055em;
   line-height: 1.2;
   white-space: nowrap;
-  transform: rotate(-2deg);
 }
 
 .architecture::after {

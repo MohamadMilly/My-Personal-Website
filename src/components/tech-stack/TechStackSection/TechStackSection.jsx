@@ -23,7 +23,7 @@ export function TechStackSection() {
     >
       <div className={styles.container}>
         <h2 className={styles.title} id="tech-stack-title">
-          My <span className={styles.tech}>Tech</span> Stack
+          My <span className="highlight">Tech</span> Stack
         </h2>
         <ul className={styles.grid}>
           {technologies.map(({ name, logo }) => (
